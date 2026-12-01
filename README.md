@@ -35,4 +35,5 @@ Main parts of the gameplay includes:
 - The zombie prefab with bodyparts and arms.
 
 ### Clip from the game
-![Visual](https://github.com/user-attachments/assets/7b07f636-e4cf-4d19-a281-20c4d123ce7f.gif)
+![Visual]([But-Worse (1).webm](https://github.com/user-attachments/assets/f2b37bd9-56cd-46a4-a050-d2dd9fc74b8b))
+
