@@ -1,7 +1,4 @@
 
-
-https://github.com/user-attachments/assets/cdf2f36b-1ffb-4ad5-a6ca-97fa4148deb2
-
 # Pi3D Example Mini-project
 
 <img width="707" height="1000" alt="Kill the zombies! (1)" src="https://github.com/user-attachments/assets/dc74afd8-838a-4bfb-8fc9-36b566a4563b" />
