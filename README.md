@@ -1,5 +1,5 @@
 
-# Pi3D Example Mini-project
+# Classic zombie game - BUT WORSE
 
 <img width="707" height="1000" alt="Kill the zombies! (1)" src="https://github.com/user-attachments/assets/dc74afd8-838a-4bfb-8fc9-36b566a4563b" />
 
