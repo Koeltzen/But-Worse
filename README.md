@@ -1,6 +1,6 @@
 # Pi3D Example Mini-project
 
-<img width="1414" height="2000" alt="Kill the zombies! (1)" src="https://github.com/user-attachments/assets/dc74afd8-838a-4bfb-8fc9-36b566a4563b" />
+<img width="707" height="1000" alt="Kill the zombies! (1)" src="https://github.com/user-attachments/assets/dc74afd8-838a-4bfb-8fc9-36b566a4563b" />
 
 
 ## Overview of the Game
