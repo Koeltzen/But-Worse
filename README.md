@@ -24,14 +24,21 @@ Main parts of the gameplay includes:
 ## Project Parts
 
 ### Scripts
-- PlayerHelath – 
-- Zombie – 
-- Shoot – 
-- Retry– 
-- MoveCharacter – 
-- ObjectSpawner – 
-- ScoreKeeper – 
+- PlayerHelath – this script controls how much helath the player has as well as how much damage they take and when/what happens when they die.
+- Zombie – The zombie script controls the navmesh part of them, so they move towards the players position at all times. It also controls their health, kills them when they have no health left, plays a sound as well as triggering the winning scene if all enemys are dead.
+- Shoot – the shooting script controls the gun. It controls reloading, the magazine size, how fast it shoot, the range and factors like that. it also plays sounds as feedback for shooting and reloading.
+- Retry – A simple scene transition that loads a scene. Used to load the game scene and thereby the level again, so it is playable once again.
 
-### Models & Prefabs
-- A model of the cheese downloaded from [sketchfab](https://sketchfab.com/3d-models/cheese-78642517ca7e43b495e73509810fbbe1)
-- Rat and cat models made with Unity primitives
+### Assets dowloaded from the internet
+- First person camera and player capsule.
+- Low poly guns. Different ones to choose from with the purpuse of the develeper to have the ability to change the gun and it's stats (in the inspector).
+- The zombie prefab with bodyparts and arms.
+
+### Clip from the game
+  ![Visual]https://github.com/user-attachments/assets/7b07f636-e4cf-4d19-a281-20c4d123ce7f
+
+
+
+
+
+
