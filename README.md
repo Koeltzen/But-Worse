@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/cdf2f36b-1ffb-4ad5-a6ca-97fa4148deb2
+
 # Pi3D Example Mini-project
 
 <img width="707" height="1000" alt="Kill the zombies! (1)" src="https://github.com/user-attachments/assets/dc74afd8-838a-4bfb-8fc9-36b566a4563b" />
@@ -35,5 +39,4 @@ Main parts of the gameplay includes:
 - The zombie prefab with bodyparts and arms.
 
 ### Clip from the game
-![Visual]([But-Worse (1).webm](https://github.com/user-attachments/assets/f2b37bd9-56cd-46a4-a050-d2dd9fc74b8b))
-
+([But-Worse (1).webm](https://github.com/user-attachments/assets/f2b37bd9-56cd-46a4-a050-d2dd9fc74b8b))
