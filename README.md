@@ -37,7 +37,7 @@ Main parts of the gameplay includes:
 
 ### Timetable
 
-<img width="249" height="343" alt="Screenshot 2026-12-01 100410" src="https://github.com/user-attachments/assets/941dbbbc-92ff-41a1-93f4-f41c7a199fd0" />
+<img width="276" height="381" alt="Screenshot 2026-12-01 100410" src="https://github.com/user-attachments/assets/941dbbbc-92ff-41a1-93f4-f41c7a199fd0" />
 
 
 ### Clip from the game
