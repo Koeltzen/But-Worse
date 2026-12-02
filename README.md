@@ -35,5 +35,10 @@ Main parts of the gameplay includes:
 - Low poly guns. Different ones to choose from with the purpuse of the develeper to have the ability to change the gun and it's stats (in the inspector).
 - The zombie prefab with bodyparts and arms.
 
+### Timetable
+
+<img width="249" height="343" alt="Screenshot 2026-12-01 100410" src="https://github.com/user-attachments/assets/941dbbbc-92ff-41a1-93f4-f41c7a199fd0" />
+
+
 ### Clip from the game
 [But-Worse (1).gif](https://github.com/user-attachments/assets/f2b37bd9-56cd-46a4-a050-d2dd9fc74b8b)
